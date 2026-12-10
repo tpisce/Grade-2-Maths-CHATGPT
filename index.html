@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#2457a7">
+<meta name="description" content="Mini game ôn tập Toán tiếng Anh lớp 2">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<title>Maths Adventure – Bé chinh phục Toán lớp 2</title>
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="brand-icon">⭐</span><div><b>Maths Adventure</b><small>Grade 2 · Learn & Play</small></div></div>
+  <button id="installBtn" class="install hidden">＋ Cài game</button>
+</header>
+<main>
+<section id="home" class="panel hero">
+  <div class="hero-art">🧠 ✏️ 🔢</div>
+  <p class="eyebrow">READY, SET, MATHS!</p>
+  <h1>Bé chinh phục<br><em>Toán lớp 2</em></h1>
+  <p class="sub">Ôn tập vui vẻ với những thử thách Toán học bằng tiếng Anh.</p>
+  <div class="stats">
+    <div><strong id="bestScore">0</strong><span>Điểm cao nhất</span></div>
+    <div><strong id="played">0</strong><span>Lượt chơi</span></div>
+    <div><strong>10</strong><span>Chủ đề</span></div>
+  </div>
+  <button id="startBtn" class="primary big">CHƠI TỔNG HỢP (50 CÂU) <span>➜</span></button>
+  <div class="home-note">Hoặc chọn 1 trong 10 chủ đề bên dưới để luyện tập riêng (50 câu/lượt)</div>
+  <div class="topic-grid" id="topicGrid"></div>
+</section>
+
+<section id="game" class="panel hidden">
+  <div class="game-head">
+    <button id="quitBtn" class="back">← Trang chủ</button>
+    <span id="topicName" class="topic-pill">Numbers</span>
+    <span class="score">⭐ <b id="score">0</b></span>
+  </div>
+  <div class="progress"><div id="progressBar"></div></div>
+  <div class="q-meta"><span id="qCount">CÂU 1 / 50</span><span id="streak">🔥 0 liên tiếp</span></div>
+  <div class="question-card">
+    <div id="emoji" class="q-emoji">🔢</div>
+    <div id="question" class="question">Question</div>
+    <div id="hint" class="hint"></div>
+    <div id="answers" class="answers"></div>
+    <div id="feedback" class="feedback hidden"></div>
+    <button id="nextBtn" class="primary next hidden">CÂU TIẾP THEO ➜</button>
+  </div>
+  <div class="game-foot">💡 Đọc kỹ câu hỏi rồi chọn đáp án nhé!</div>
+</section>
+
+<section id="result" class="panel hidden">
+  <div class="result-icon" id="resultIcon">🏆</div>
+  <p class="eyebrow">ROUND COMPLETE!</p>
+  <h2 id="resultTitle">Tuyệt vời!</h2>
+  <p id="resultText" class="sub"></p>
+  <div class="result-score"><strong id="finalScore">0</strong><span> / 500 điểm</span></div>
+  <div class="result-stats">
+    <div><b id="correctCount">0</b><span>Trả lời đúng</span></div>
+    <div><b id="wrongCount">0</b><span>Số câu sai</span></div>
+    <div><b id="accuracy">0%</b><span>Tỷ lệ chính xác</span></div>
+  </div>
+  <button id="againBtn" class="primary big">CHƠI LẠI <span>↻</span></button>
+  <button id="homeBtn" class="secondary">Về trang chủ</button>
+  <p class="home-note">Cố gắng mỗi ngày một chút, bé sẽ tiến bộ! 🌈</p>
+</section>
+</main>
+<footer>Made for curious little mathematicians 💙</footer>
+<script src="questions.js"></script>
+<script src="app.js"></script>
+</body></html>
